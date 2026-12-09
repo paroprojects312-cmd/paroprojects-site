@@ -1115,3 +1115,132 @@ footer a {
 @media (max-width: 640px) {
   .jump-nav { border-radius: 14px; padding: 16px 20px; }
 }
+
+/* ---- About Us: team ---- */
+
+.team-jump {
+  text-align: center;
+  margin: 18px 0 0;
+  font-size: 0.95rem;
+}
+
+.team-section {
+  border-top: 1px solid var(--border);
+}
+
+.team-member {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 36px;
+  align-items: start;
+  max-width: 860px;
+  margin: 0 auto 56px;
+}
+
+.team-member:last-child { margin-bottom: 0; }
+
+.team-member img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 9 / 10;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--cream-dark);
+}
+
+.team-bio h3 {
+  font-size: 1.6rem;
+  margin: 0 0 2px;
+}
+
+.team-role {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.78rem;
+  color: var(--maroon);
+  margin: 0 0 14px;
+}
+
+.team-bio p:not(.team-role) {
+  margin: 0 0 1em;
+}
+
+.team-bio p:last-child { margin-bottom: 0; }
+
+@media (max-width: 640px) {
+  .team-member {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .team-member img { max-width: 280px; }
+}
+
+/* ---- Founders photo (home + about) ---- */
+
+.founders-photo {
+  max-width: 460px;
+  margin: 4px auto 28px;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.founders-photo img {
+  width: 100%;
+  height: auto;
+}
+
+/* ---- Consultation page ---- */
+
+.consult-prose {
+  max-width: 700px;
+}
+
+.consult-lede {
+  font-size: 1.15rem;
+}
+
+.consult-prose h2 {
+  text-align: left;
+  font-size: 1.6rem;
+  margin: 1.6em 0 0.5em;
+}
+
+.consult-prose p { margin: 0 0 1.2em; }
+
+.consult-list {
+  margin: 0 0 1.2em;
+  padding-left: 1.2em;
+}
+
+.consult-list li { margin-bottom: 0.4em; }
+
+.price-box {
+  background: var(--cream-dark);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 28px;
+  margin-top: 36px;
+  text-align: center;
+}
+
+.price-box h2 {
+  text-align: center;
+  margin: 0 0 0.2em;
+}
+
+.price-box .price {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 2.6rem;
+  color: var(--maroon);
+  margin: 0 0 0.3em;
+  line-height: 1.1;
+}
+
+.price-box p:last-child { margin: 0; color: var(--ink-soft); }
+
+.consult-teaser {
+  grid-template-columns: 1fr;
+  margin-top: 24px;
+}
